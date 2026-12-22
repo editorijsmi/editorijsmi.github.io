@@ -107,6 +107,14 @@
       border-bottom: 2px solid #e2e8f0;
     }
 
+    .site-ref-link {
+      display: inline-block;
+      margin-bottom: 18px;
+      color: #0b2e59;
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
     .intro-text {
       color: #475569;
       margin-bottom: 22px;
@@ -162,6 +170,15 @@
       box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
     }
 
+    .book-cover {
+      width: 125px;
+      height: auto;
+      border-radius: 6px;
+      display: block;
+      margin: 0 auto 12px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    }
+
     .book-title {
       font-size: 16px;
       font-weight: 700;
@@ -193,15 +210,6 @@
       background-color: #e68a00;
     }
 
-    .article-placeholder {
-      background: #f8fafc;
-      border: 1px dashed #cbd5e1;
-      border-radius: 10px;
-      padding: 20px;
-      color: #475569;
-      font-size: 14.5px;
-    }
-
     footer {
       text-align: center;
       padding: 22px 16px;
@@ -230,7 +238,8 @@
   <main>
     <section id="home" class="page-section active">
       <div class="card-panel">
-        <h2 class="section-title">Welcome</h2>
+        <h2 class="section-title">Editor IJSMI</h2>
+        <a class="site-ref-link" href="https://www.ijsmi.com" target="_blank" rel="noopener noreferrer">www.ijsmi.com</a>
         <p class="intro-text">
           Explore published books and journal articles covering Data Science, R & Python Programming, Machine Learning, Deep Learning, Bayesian Statistics, Biostatistics, Clinical Trials, Generative AI, and Finance.
         </p>
@@ -244,6 +253,7 @@
     <section id="books" class="page-section">
       <div class="card-panel">
         <h2 class="section-title">Books</h2>
+        <a class="site-ref-link" href="https://www.ijsmi.com/book.php" target="_blank" rel="noopener noreferrer">www.ijsmi.com/book.php</a>
         <p class="intro-text">Search by title or ISBN to open the Amazon product page.</p>
         <input
           type="text"
@@ -256,6 +266,7 @@
         <div class="books-grid" id="booksGrid">
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/81TLcs" alt="Deep Learning Models and its application cover" />
               <h3 class="book-title">Deep Learning Models and its application: An overview with the help of R software</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9781796489033</p>
             </div>
@@ -264,6 +275,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/71W-J" alt="Machine Learning cover" />
               <h3 class="book-title">Machine Learning: An overview with the help of R software</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9781790122622</p>
             </div>
@@ -272,6 +284,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/81Ji4lm" alt="Essentials of Bio-Statistics cover" />
               <h3 class="book-title">Essentials of Bio-Statistics: An overview with the help of Software</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9781725921221</p>
             </div>
@@ -280,6 +293,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/817IWl" alt="Designing and Conducting Clinical Trials cover" />
               <h3 class="book-title">Designing and Conducting Clinical Trials: An overview</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9781096489085</p>
             </div>
@@ -288,6 +302,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/81035I" alt="Python programming for Data Scientists cover" />
               <h3 class="book-title">Python programming for Data Scientists: From Introductory concepts to Machine Learning Models</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9781708620288</p>
             </div>
@@ -296,6 +311,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/719A2I" alt="Introduction to Statistical Methods cover" />
               <h3 class="book-title">Introduction to Statistical Methods</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9798629947158</p>
             </div>
@@ -304,6 +320,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/71PbyI" alt="R Programming cover" />
               <h3 class="book-title">R Programming - A comprehensive guide</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9798654217325</p>
             </div>
@@ -312,6 +329,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/71SxZX" alt="Digital Technologies cover" />
               <h3 class="book-title">Digital Technologies: An overview of concepts, tools and techniques associated with it</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9798690221096</p>
             </div>
@@ -320,6 +338,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/71DDE" alt="Digital Marketing cover" />
               <h3 class="book-title">Digital Marketing: An Overview</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9798671368567</p>
             </div>
@@ -328,6 +347,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/81oAFI" alt="Ways to become successful in career cover" />
               <h3 class="book-title">Ways to become successful in career: Required skill sets</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9798636897071</p>
             </div>
@@ -336,6 +356,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/8147XF" alt="Ways to lead a healthy life cover" />
               <h3 class="book-title">Ways to lead a healthy life: are we ready?</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 978-1651424049</p>
             </div>
@@ -344,6 +365,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/81Wm" alt="Essential of Biostatistics 2nd in Series cover" />
               <h3 class="book-title">Essential of Biostatistics: An Overview with the help of software - 2nd in Series: Pocket Guide</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9781729293577</p>
             </div>
@@ -352,6 +374,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/81RcT3" alt="Application of statistical tools in biomedical domain cover" />
               <h3 class="book-title">Application of statistical tools in biomedical domain: An overview with help of software</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9781986988551</p>
             </div>
@@ -360,6 +383,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/81cUW" alt="Exploring the world through the experience of an unknown traveller cover" />
               <h3 class="book-title">Exploring the world through the experience of an unknown traveller : City of London - First in Series</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9781790967520</p>
             </div>
@@ -368,6 +392,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/71-glc" alt="Deep Learning Models explored with help of Python Programming cover" />
               <h3 class="book-title">Deep Learning Models explored with help of Python Programming</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9798558877953</p>
             </div>
@@ -376,6 +401,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/71Ikdj" alt="Clinical Trial Management cover" />
               <h3 class="book-title">Clinical Trial Management: an Overview</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9781393386179</p>
             </div>
@@ -384,6 +410,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/61YXsy" alt="Introduction to Non Parametric Methods through R Software cover" />
               <h3 class="book-title">Introduction to Non Parametric Methods through R Software</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9798355676940</p>
             </div>
@@ -392,6 +419,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/71zRAI" alt="Introduction to Business Statistics through R software cover" />
               <h3 class="book-title">Introduction to Business Statistics through R software</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9798355676940</p>
             </div>
@@ -400,6 +428,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/81YbCI" alt="Generative AI cover" />
               <h3 class="book-title">Generative AI: An Overview</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9798288676543</p>
             </div>
@@ -408,6 +437,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/81c69f" alt="Augmented Analytics cover" />
               <h3 class="book-title">Augmented Analytics</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9798180486714</p>
             </div>
@@ -416,6 +446,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/81BavC" alt="Stock Price prediction cover" />
               <h3 class="book-title">Stock Price prediction using Traditional, Machine learning and Artificial Intelligence models</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 979-8235368125</p>
             </div>
@@ -424,6 +455,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/81Ox+C" alt="Investment Handbook for Starters cover" />
               <h3 class="book-title">Investment Handbook for Starters: Learn, Analyze and Invest</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9798191127675</p>
             </div>
@@ -432,6 +464,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/712OR" alt="Biostatistics explored through Python cover" />
               <h3 class="book-title">Biostatistics explored through Python: A Practical Guide to Statistical Analysis in Biomedical Sciences</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9798193815037</p>
             </div>
@@ -440,6 +473,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/71ec5V" alt="AP Statistics Course Guide cover" />
               <h3 class="book-title">AP Statistics Course Guide</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9798165531330</p>
             </div>
@@ -448,6 +482,7 @@
 
           <article class="book-card">
             <div>
+              <img class="book-cover" loading="lazy" src="https://m.media-amazon.com/images/I/81e9Q" alt="Much needed improvement in Lifestyle and Health cover" />
               <h3 class="book-title">Much needed improvement in Lifestyle and Health in the Era of Artificial Intelligence</h3>
               <p class="book-isbn"><strong>ISBN:</strong> 9798146620558</p>
             </div>
@@ -460,10 +495,7 @@
     <section id="journals" class="page-section">
       <div class="card-panel">
         <h2 class="section-title">Journal Articles</h2>
-        <p class="intro-text">Published research papers and peer-reviewed journal articles</p>
-        <div class="article-placeholder">
-          
-        </div>
+        <a class="site-ref-link" href="https://www.ijsmi.com" target="_blank" rel="noopener noreferrer">Refer to www.ijsmi.com</a>
       </div>
     </section>
   </main>
